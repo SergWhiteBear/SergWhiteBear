@@ -3,7 +3,7 @@
 
 - 📫 Telegram: **@SergWhiteBear**
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">LeetCode</h3>
 <p align="left">
 <a href="https://www.leetcode.com/serg_white_bear" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="serg_white_bear" height="30" width="40" /></a>
 </p>

@@ -20,3 +20,6 @@ Bachelor's degree in mathematics and computer science
 
 ### LeetCode statistics
 [![LeetCode stats](https://leetcode-stats-six.vercel.app/?username=Serg_White_Bear&theme=dark)](https://github.com/KnlnKS/leetcode-stats)
+
+[![LeetCode submissions](https://leetcode-stats-six.vercel.app/Serg_White_Bear/graph?theme=dark)](https://github.com/KnlnKS/leetcode-stats)
+
